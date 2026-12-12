@@ -138,5 +138,9 @@
   {
     "url": "https://cwiki.apache.org/",
     "error": "error when dialing .*"
+  },
+  {
+    "url": "https://news.apache.org/.*",
+    "error": "403"
   }
 ]
