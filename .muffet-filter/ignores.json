@@ -24,6 +24,10 @@
     "error": "id #apache-license-version-20 not found"
   },
   {
+    "url": "https://www.apache.org/foundation/leadership",
+    "error": "404"
+  },
+  {
     "url": "https://opensource.org/licenses/Apache-2.0",
     "error": "403"
   },
